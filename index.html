@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinco - Turismo en Guatavita</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">VINCO Reservas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="alojamiento.html">Alojamiento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Transporte</a></li>
+                    <li class="nav-item"><a class="nav-link" href="atracciones.html">Atracciones</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Buscador Principal -->
+    <header class="bg-dark text-white text-center py-5" style="background: url('hero-guatavita.jpg') center/cover;">
+        <div class="container py-5">
+            <h1 class="display-4 fw-bold">Descubre la Magia de Guatavita</h1>
+            <p class="lead">Reserva tu transporte, hotel y aventuras con Vinco.</p>
+            
+            <div class="card mt-4 p-3 mx-auto shadow-lg text-dark" style="max-width: 800px;">
+                <form class="row g-3 align-items-end">
+                    <div class="col-md-3">
+                        <label class="form-label">¿Qué buscas?</label>
+                        <select class="form-select">
+                            <option selected>Todo...</option>
+                            <option>Glamping / Cabaña</option>
+                            <option>Tour Laguna</option>
+                            <option>Transporte</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label">Llegada</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="col-md-3">
+                        <label class="form-label">Personas</label>
+                        <input type="number" class="form-control" value="2" min="1">
+                    </div>
+                    <div class="col-md-3">
+                        <button type="submit" class="btn btn-success w-100">Buscar Disponibilidad</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Planes Completos -->
+    <section class="container py-5" id="planes-completos">
+        <div class="text-center mb-5">
+            <span class="badge bg-warning text-dark mb-2 px-3 py-2 text-uppercase tracking-wide">Vinco Premium</span>
+            <h2 class="fw-bold display-6">Planes Todo Incluido</h2>
+            <p class="text-muted lead">No te preocupes por la logística. Reserva transporte, hospedaje, alimentación y aventuras en un solo paquete.</p>
+        </div>
+
+        <div class="row g-4">
+            
+            <!-- Plan 1: Escapada Romántica -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow border-0 rounded-4 overflow-hidden position-relative">
+                    <div class="position-absolute top-0 end-0 p-3 z-1">
+                        <span class="badge bg-danger fs-6 shadow-sm"><i class="bi bi-heart-fill"></i> Parejas</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Escapada romántica en Guatavita" style="height: 220px; object-fit: cover;">
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h4 class="card-title fw-bold">Escapada Romántica</h4>
+                        <p class="card-text text-muted small">2 días / 1 noche. El plan perfecto para desconectarse y disfrutar en pareja frente al embalse.</p>
+                        
+                        <ul class="list-group list-group-flush mb-4 mt-2 small">
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-car-front-fill text-primary me-2"></i> Traslado privado Bogotá - Guatavita</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-house-door-fill text-primary me-2"></i> 1 Noche en Glamping con Jacuzzi</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-ticket-perforated-fill text-primary me-2"></i> Paseo en Velero al atardecer</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-cup-hot-fill text-primary me-2"></i> Cena romántica y desayuno</li>
+                        </ul>
+                        
+                        <div class="mt-auto border-top pt-3 text-center">
+                            <p class="text-muted small mb-1">Precio por pareja desde</p>
+                            <h3 class="text-primary fw-bold mb-3">$650.000 <span class="fs-6 text-muted fw-normal">COP</span></h3>
+                            <button class="btn btn-primary w-100 fw-bold rounded-pill">Reservar Plan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plan 2: Aventura Total -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow border-primary border-2 rounded-4 overflow-hidden position-relative">
+                    <div class="position-absolute top-0 end-0 p-3 z-1">
+                        <span class="badge bg-primary fs-6 shadow-sm"><i class="bi bi-star-fill text-warning"></i> Más Vendido</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Caminata Laguna de Guatavita" style="height: 220px; object-fit: cover;">
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h4 class="card-title fw-bold">Aventura y Leyenda</h4>
+                        <p class="card-text text-muted small">Full day + Noche. Sumérgete en la naturaleza y la historia de la cultura Muisca.</p>
+                        
+                        <ul class="list-group list-group-flush mb-4 mt-2 small">
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-bus-front-fill text-primary me-2"></i> Transporte en van compartida</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-house-door-fill text-primary me-2"></i> 1 Noche en Cabaña Bosque Nativo</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-compass-fill text-primary me-2"></i> Tour Laguna Sagrada + Cabalgata</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-egg-fried text-primary me-2"></i> Almuerzo típico y desayuno</li>
+                        </ul>
+                        
+                        <div class="mt-auto border-top pt-3 text-center">
+                            <p class="text-muted small mb-1">Precio por persona desde</p>
+                            <h3 class="text-primary fw-bold mb-3">$280.000 <span class="fs-6 text-muted fw-normal">COP</span></h3>
+                            <button class="btn btn-primary w-100 fw-bold rounded-pill">Reservar Plan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plan 3: Magia Familiar -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow border-0 rounded-4 overflow-hidden position-relative">
+                    <div class="position-absolute top-0 end-0 p-3 z-1">
+                        <span class="badge bg-success fs-6 shadow-sm"><i class="bi bi-people-fill"></i> Familias</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Turismo en familia Guatavita" style="height: 220px; object-fit: cover;">
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h4 class="card-title fw-bold">Magia Familiar</h4>
+                        <p class="card-text text-muted small">2 días / 1 noche. Diversión asegurada para grandes y chicos en el casco urbano y alrededores.</p>
+                        
+                        <ul class="list-group list-group-flush mb-4 mt-2 small">
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-car-front-fill text-primary me-2"></i> Transporte ida y vuelta (SUV)</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-building text-primary me-2"></i> 1 Noche en Hotel Colonial (Hab. Múltiple)</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-camera-fill text-primary me-2"></i> Entradas a Casa Loca y Museo</li>
+                            <li class="list-group-item bg-transparent px-0"><i class="bi bi-cup-straw text-primary me-2"></i> Desayunos y cena familiar</li>
+                        </ul>
+                        
+                        <div class="mt-auto border-top pt-3 text-center">
+                            <p class="text-muted small mb-1">Precio grupo (4 pax) desde</p>
+                            <h3 class="text-primary fw-bold mb-3">$850.000 <span class="fs-6 text-muted fw-normal">COP</span></h3>
+                            <button class="btn btn-primary w-100 fw-bold rounded-pill">Reservar Plan</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atracciones en Guatavita - Vinco</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">VINCO Reservas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="alojamientos.html">Alojamiento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Transporte</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="atracciones.html">Atracciones</a></li>
+                    <!-- Botón del carrito -->
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-warning fw-bold" href="#">
+                            <i class="bi bi-cart3"></i> Mi Reserva <span class="badge bg-danger">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado -->
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Inicio</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Atracciones</li>
+            </ol>
+        </nav>
+        <h2 class="fw-bold mb-4">Experiencias y Aventuras en Guatavita</h2>
+    </div>
+
+    <!-- Contenido Principal -->
+    <div class="container mb-5">
+        <div class="row">
+            
+            <!-- Barra Lateral de Filtros -->
+            <aside class="col-lg-3 mb-4">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Categorías</h5>
+                        <hr>
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="naturaleza" id="chkNaturaleza" checked>
+                                <label class="form-check-label" for="chkNaturaleza">Naturaleza y Senderismo</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="agua" id="chkAgua" checked>
+                                <label class="form-check-label" for="chkAgua">Actividades Acuáticas</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="entretenimiento" id="chkEntre" checked>
+                                <label class="form-check-label" for="chkEntre">Entretenimiento</label>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline-primary w-100">Filtrar</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Cuadrícula de Atracciones -->
+            <div class="col-lg-9">
+                <div class="row g-4">
+                    
+                    <!-- Laguna de Guatavita -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1579705745145-2b0e674a7eb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Laguna de Guatavita" style="height: 200px; object-fit: cover;">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-success mb-2 w-50">Naturaleza</span>
+                                <h5 class="card-title fw-bold">Reserva Laguna de Guatavita</h5>
+                                <p class="card-text text-muted small">Caminata guiada hacia la laguna sagrada. Conoce la leyenda de El Dorado.</p>
+                                <div class="mt-auto">
+                                    <h5 class="text-primary fw-bold mb-3">$25.000 <span class="fs-6 text-muted fw-normal">COP / pax</span></h5>
+                                    <button class="btn btn-primary w-100 fw-bold">Añadir a la Reserva</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Paseo en Velero -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1544321682-14c1fce9ba28?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Paseo en Velero Tominé" style="height: 200px; object-fit: cover;">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-info text-dark mb-2 w-50">Acuática</span>
+                                <h5 class="card-title fw-bold">Paseo en Velero</h5>
+                                <p class="card-text text-muted small">Navega por el Embalse de Tominé impulsado por el viento. Ideal para parejas o familias.</p>
+                                <div class="mt-auto">
+                                    <h5 class="text-primary fw-bold mb-3">$80.000 <span class="fs-6 text-muted fw-normal">COP / pax</span></h5>
+                                    <button class="btn btn-primary w-100 fw-bold">Añadir a la Reserva</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Casa Loca (Al revés) -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Casa al Revés" style="height: 200px; object-fit: cover;">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-warning text-dark mb-2 w-50">Entretenimiento</span>
+                                <h5 class="card-title fw-bold">La Casa Loca</h5>
+                                <p class="card-text text-muted small">Una experiencia visual única y divertidas ilusiones ópticas en una casa totalmente invertida.</p>
+                                <div class="mt-auto">
+                                    <h5 class="text-primary fw-bold mb-3">$22.000 <span class="fs-6 text-muted fw-normal">COP / pax</span></h5>
+                                    <button class="btn btn-primary w-100 fw-bold">Añadir a la Reserva</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cabalgata -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1553514207-681640a2bbdb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Montar a caballo" style="height: 200px; object-fit: cover;">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-success mb-2 w-50">Naturaleza</span>
+                                <h5 class="card-title fw-bold">Cabalgata por el Valle</h5>
+                                <p class="card-text text-muted small">Recorrido guiado a caballo por senderos veredales con vistas al embalse.</p>
+                                <div class="mt-auto">
+                                    <h5 class="text-primary fw-bold mb-3">$45.000 <span class="fs-6 text-muted fw-normal">COP / hora</span></h5>
+                                    <button class="btn btn-primary w-100 fw-bold">Añadir a la Reserva</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Caminata Ecológica -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Caminata ecológica" style="height: 200px; object-fit: cover;">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-success mb-2 w-50">Naturaleza</span>
+                                <h5 class="card-title fw-bold">Caminata de Montaña</h5>
+                                <p class="card-text text-muted small">Senderismo por rutas de bosque nativo. Incluye guía local y seguro contra accidentes.</p>
+                                <div class="mt-auto">
+                                    <h5 class="text-primary fw-bold mb-3">$30.000 <span class="fs-6 text-muted fw-normal">COP / pax</span></h5>
+                                    <button class="btn btn-primary w-100 fw-bold">Añadir a la Reserva</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
